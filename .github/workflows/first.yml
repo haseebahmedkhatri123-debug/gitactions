@@ -1,0 +1,9 @@
+name: firstdeloy
+on: workflow_dispatch
+
+jobs:
+  test:
+     steps:
+      - name: "Hello World"
+      run: echo "Hello World"
+        
