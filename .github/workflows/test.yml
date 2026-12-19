@@ -1,10 +1,11 @@
-name: firstdeloy
+name: gitactions
 
-on: workflow_dispatch
+on: push
 
 jobs:
   test:
      runs-on: ubuntu-latest
      steps:
-       - name: "Hello world"
-         run: echo "hello World"
+         - run: echo "hello World"
+         - run: touch abc.txt
+         - run: echo "We are Learning github actions" >> abc.txt
